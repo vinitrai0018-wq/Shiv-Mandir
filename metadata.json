@@ -1,0 +1,6 @@
+{
+  "name": "Shiv Mandir Parsa",
+  "description": "A beautiful devotional app for the historic Shiv Mandir Parsa, featuring virtual darshan, aarti plate, daily chants counter (Mala), prayer logs, and sacred Shiva stotrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
